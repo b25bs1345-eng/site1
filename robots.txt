@@ -29,4 +29,4 @@ Disallow: /
 User-agent: *
 Allow: /
 
-Sitemap: https://www.prayas.online/sitemap.xml
+Sitemap: https://www.uditahomestay.com/sitemap.xml
