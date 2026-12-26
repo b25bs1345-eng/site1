@@ -125,7 +125,7 @@ if (backToTopBtn) {
 ========================================================== */
 
 (function () {
-    const BOOKING_URL = "https://booking.prayas.online";
+    const BOOKING_URL = "https://booking.uditahomestay.com";
 
     window.KeyIOBooking = {
         url: BOOKING_URL,
